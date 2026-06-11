@@ -41,7 +41,7 @@ config.substitutions.append(
     ('%TCL_PATH%', config.circt_src_root + '/build/lib/'))
 config.substitutions.append(('%CIRCT_SOURCE%', config.circt_src_root))
 
-llvm_config.with_system_environment(['HOME', 'INCLUDE', 'LIB', 'TMP', 'TEMP'])
+llvm_config.with_system_environment(['HOME', 'INCLUDE', 'LIB', 'TMP', 'TEMP', 'SDKROOT', 'NIX_CFLAGS_COMPILE', 'NIX_LDFLAGS', 'CPATH', 'CPLUS_INCLUDE_PATH'])
 
 llvm_config.use_default_substitutions()
 
