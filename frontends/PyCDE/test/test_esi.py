@@ -657,3 +657,4 @@ class TestListWindowToSerialZeroWidth(Module):
         TestListWindowToSerialZeroWidth.fifo_depth)(
             clk=self.clk, rst=self.rst, parallel_in=self.parallel_lst_in)
     self.serial_lst_out = to_serial.serial_out
+
