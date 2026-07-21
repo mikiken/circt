@@ -183,5 +183,13 @@ def HWConvertBitcasts : Pass<"hw-convert-bitcasts", "mlir::ModuleOp"> {
   let dependentDialects = ["comb::CombDialect"];
 }
 
+def HogeWires : Pass<"hw-hoge-wires", "hw::HWModuleOp"> {
+  let summary = "Change all wires' name to hoge_<n>.";
+  let description = [{
+    Very basic pass that numbers all of the wires in a given module.
+    The wires' names are then all converte to hoge_<that number>.
+  }];
+  let constructor = "circt::hw::createHogeWiresPass()";
+}
 
 #endif // CIRCT_DIALECT_HW_PASSES_TD

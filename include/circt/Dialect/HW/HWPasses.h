@@ -22,6 +22,8 @@ namespace hw {
 #define GEN_PASS_DECL
 #include "circt/Dialect/HW/Passes.h.inc"
 
+std::unique_ptr<mlir::Pass> createHogeWiresPass();
+
 /// Generate the code for registering passes.
 #define GEN_PASS_REGISTRATION
 #include "circt/Dialect/HW/Passes.h.inc"

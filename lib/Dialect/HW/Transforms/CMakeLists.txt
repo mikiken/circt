@@ -11,6 +11,7 @@ add_circt_dialect_library(CIRCTHWTransforms
   VerifyInnerRefNamespace.cpp
   FlattenModules.cpp
   HWVectorization.cpp
+  HogeWires.cpp
 
   DEPENDS
   CIRCTHWTransformsIncGen
